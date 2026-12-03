@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "treasury-fx-forecaster"
+version = "0.1.0"
+description = "Assignment 09: Real-Time Corporate Treasury Cash-Flow & FX Liquidity Forecaster"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy", "pandas", "pyarrow"]
+
+[tool.setuptools]
+py-modules = ["treasury_engine"]
